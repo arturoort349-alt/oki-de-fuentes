@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Oki de Fuentes · Coach de Bienestar para Docentes</title>
+<meta name="description" content="Acompañamiento personalizado 1:1 para docentes: recupera bienestar, energía, claridad y equilibrio en tu vida profesional y personal. Cholula, Puebla.">
+<link rel="icon" href="img/Oki-de-Fuentes-AppleIcon-01.png">
+<link rel="apple-touch-icon" href="img/Oki-de-Fuentes-AppleIcon-01.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--br:#664c40;--br2:#4b342b;--rose:#bd8b8b;--blush:#f3e7e3;--blush2:#ead6cf;--paper:#f8f7f4;--ink:#2a1f1a;--mut:#6e5f58;--teal:#2b8995;--teal2:#1f6c76;--line:rgba(102,76,64,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Manrope,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{position:relative}
+.serif{font-family:Cormorant,serif}
+.eyebrow{font:700 12px Manrope;letter-spacing:.24em;text-transform:uppercase;color:var(--teal);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:currentColor}
+h2{font:600 clamp(40px,8.5vw,72px)/1.02 Cormorant;letter-spacing:-.02em;color:var(--br2);margin-top:16px}
+h2 em{font-style:italic;color:var(--rose)}
+.lead{font-size:clamp(17px,4.4vw,19px);color:var(--mut);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 28px;border-radius:999px;font:700 15px Manrope;letter-spacing:.02em;cursor:pointer;border:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background .35s;position:relative;overflow:hidden}
+.btn .ar{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;transition:transform .35s}
+.btn:hover{transform:translateY(-3px)}.btn:hover .ar{transform:translateX(4px)}
+.btn.p{background:var(--br);color:#fff;box-shadow:0 14px 34px rgba(102,76,64,.32)}
+.btn.p .ar{background:rgba(255,255,255,.18)}
+.btn.p:hover{background:var(--br2)}
+.btn.o{border:1.5px solid var(--br);color:var(--br)}
+.btn.w{background:#fff;color:var(--br2)}
+.btn.t{background:var(--teal);color:#fff;box-shadow:0 14px 34px rgba(43,137,149,.3)}
+/* top bar + nav */
+.top{background:var(--br2);color:#e9dcd6;font-size:13px;font-weight:600}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+.top span:last-child{display:none}
+nav{position:sticky;top:0;z-index:50;background:rgba(248,247,244,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+nav.sc{border-color:var(--line);box-shadow:0 10px 30px rgba(75,52,43,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+nav .logo img{height:44px;width:auto}
+nav .links{display:none;gap:30px;font-weight:600;font-size:14.5px;color:var(--mut)}
+nav .links a{position:relative;padding:6px 0}
+nav .links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:100%;background:var(--br);transform:scaleX(0);transform-origin:right;transition:transform .4s}
+nav .links a:hover{color:var(--br2)}nav .links a:hover::after{transform:scaleX(1);transform-origin:left}
+nav .btn{padding:12px 20px;font-size:14px}
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--teal);z-index:60;width:0}
+/* hero */
+.hero{padding:38px 0 70px;overflow:hidden}
+.hero .grid{display:grid;gap:34px;align-items:center}
+.hero h1{font:600 clamp(46px,12.5vw,80px)/1 Cormorant;letter-spacing:-.025em;color:var(--br2)}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:inline-block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.ready .hero h1 .ln span{transform:none}
+.hero .lead{margin:24px 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{display:flex;align-items:baseline;gap:8px;padding:12px 16px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.chip b{font:600 30px/1 Cormorant;color:var(--br)}
+.chip span{font-size:13px;font-weight:600;color:var(--mut)}
+.photo{position:relative;justify-self:center;width:min(100%,460px)}
+.photo .frame{border-radius:240px 240px 28px 28px;overflow:hidden;aspect-ratio:4/5;background:var(--blush);box-shadow:0 40px 80px rgba(75,52,43,.22)}
+.photo .frame img{width:100%;height:100%;object-fit:cover;object-position:top;transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}
+.ready .photo .frame img{transform:scale(1)}
+.photo .arc{position:absolute;inset:-18px -18px auto auto;width:140px;height:140px;border:1.5px solid var(--rose);border-radius:50%;animation:spin 30s linear infinite}
+.photo .arc::after{content:"";position:absolute;top:8px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo .card{position:absolute;left:-14px;bottom:30px;background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 20px 50px rgba(75,52,43,.18);display:flex;gap:14px;align-items:center;max-width:250px;animation:float 6s ease-in-out infinite}
+.photo .card i{width:44px;height:44px;border-radius:50%;background:var(--blush);display:grid;place-items:center;flex:none;color:var(--br)}
+.photo .card b{display:block;font-size:14px;color:var(--br2)}
+.photo .card small{font-size:12.5px;color:var(--mut)}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* identify */
+.idf{background:var(--br2);color:#f3e9e4;padding:100px 0 50px;border-radius:40px 40px 0 0}
+.idf h2{color:#fff}.idf h2 em{color:#e8b9b2}
+.idf .eyebrow{color:#e8b9b2}
+.idf .lead{color:#cdbab2}
+.sits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0 26px}
+.sit{background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.12);border-radius:22px;padding:20px 16px;cursor:pointer;transition:.35s;text-align:left;color:inherit;font:inherit;display:flex;flex-direction:column;gap:14px;position:relative}
+.sit:hover{border-color:rgba(232,185,178,.6);transform:translateY(-3px)}
+.sit svg{width:34px;height:34px;stroke:#e8b9b2;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sit b{font-size:16px;line-height:1.25;font-weight:700}
+.sit .ck{position:absolute;top:14px;right:14px;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:.3s}
+.sit .ck svg{width:14px;height:14px;stroke:var(--br2);stroke-width:3;opacity:0}
+.sit.on{background:#f3e7e3;color:var(--br2);border-color:#f3e7e3}
+.sit.on svg{stroke:var(--br)}
+.sit.on .ck{background:var(--teal);border-color:var(--teal)}.sit.on .ck svg{opacity:1;stroke:#fff}
+.verdict{border-radius:24px;padding:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.verdict p{font:500 24px/1.3 Cormorant;color:#fff}
+.verdict .meter{width:100%;height:6px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.verdict .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8b9b2,var(--teal));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+/* quote */
+.quote{background:var(--br2);padding:0 0 110px;color:#fff}
+.quote .q{border-top:1px solid rgba(255,255,255,.14);padding-top:56px;display:grid;gap:28px}
+.quote .big{font:500 clamp(36px,8vw,66px)/1.06 Cormorant;letter-spacing:-.02em}
+.quote .big em{color:#e8b9b2}
+.quote p{color:#cdbab2;font-size:17px;max-width:560px}
+/* about */
+.about{padding:110px 0}
+.about .grid{display:grid;gap:44px;align-items:center}
+.about .pic{position:relative}
+.about .pic .img{border-radius:28px;overflow:hidden;aspect-ratio:1}
+.about .pic .img img{width:100%;height:100%;object-fit:cover}
+.about .pic .badge{position:absolute;right:-8px;bottom:-24px;background:var(--teal);color:#fff;border-radius:24px;padding:20px 22px;box-shadow:0 20px 50px rgba(43,137,149,.35)}
+.about .pic .badge b{display:block;font:600 56px/1 Cormorant}
+.about .pic .badge span{font-size:13px;font-weight:700;letter-spacing:.06em}
+.about .name{font:600 clamp(40px,9vw,60px)/1 Cormorant;color:var(--br2);margin:16px 0 4px}
+.about .role{font-weight:800;letter-spacing:.2em;font-size:12px;color:var(--rose);text-transform:uppercase}
+.about .bio{margin:22px 0 28px;color:var(--mut);font-size:17px}
+.feats{display:grid;gap:12px}
+.feat{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px;border-radius:20px;background:#fff;border:1px solid var(--line);transition:.35s}
+.feat:hover{transform:translateX(6px);border-color:var(--rose)}
+.feat i{width:48px;height:48px;border-radius:14px;background:var(--blush);display:grid;place-items:center;color:var(--br)}
+.feat svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.feat b{display:block;font-size:16px;color:var(--br2)}
+.feat span{font-size:14.5px;color:var(--mut)}
+/* help */
+.help{padding:100px 0;background:var(--blush);border-radius:40px}
+.pillars{display:grid;gap:18px;margin-top:44px}
+.pil{background:#fff;border-radius:28px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 18px 44px rgba(75,52,43,.08)}
+.pil:hover{transform:translateY(-8px);box-shadow:0 30px 70px rgba(75,52,43,.16)}
+.pil .im{aspect-ratio:4/3;overflow:hidden;position:relative}
+.pil .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.pil:hover .im img{transform:scale(1.07)}
+.pil .im span{position:absolute;left:18px;top:18px;font:600 15px Cormorant;font-style:italic;background:rgba(255,255,255,.92);color:var(--br2);padding:4px 14px;border-radius:999px}
+.pil .tx{padding:24px 24px 28px}
+.pil h3{font:600 36px/1 Cormorant;color:var(--br2);margin-bottom:10px}
+.pil p{color:var(--mut);font-size:15.5px}
+/* method */
+.method{padding:110px 0}
+.method .grid{display:grid;gap:40px}
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:1.5px;background:var(--line)}
+.tl .fill{position:absolute;left:11px;top:6px;width:1.5px;height:0;background:var(--teal);transition:height .2s linear}
+.st{position:relative;padding:0 0 38px}
+.st:last-child{padding-bottom:0}
+.st::before{content:"";position:absolute;left:-29px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--rose);transition:.4s}
+.st.v::before{background:var(--teal);border-color:var(--teal);box-shadow:0 0 0 6px rgba(43,137,149,.15)}
+.st small{font:700 12px Manrope;letter-spacing:.2em;color:var(--rose)}
+.st h3{font:600 32px/1.05 Cormorant;color:var(--br2);margin:4px 0 8px}
+.st p{color:var(--mut)}
+/* program */
+.prog{background:#2f2622;color:#f1e7e2;padding:110px 0;border-radius:40px}
+.prog h2{color:#fff}.prog h2 em{color:#e8b9b2}.prog .eyebrow{color:#7cc7d0}
+.items{display:grid;gap:14px;margin-top:44px}
+.it{border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:26px 24px;background:rgba(255,255,255,.03);transition:.4s;position:relative;overflow:hidden}
+.it::before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(189,139,139,.18),transparent 60%);opacity:0;transition:.3s}
+.it:hover::before{opacity:1}
+.it .n{font:600 46px/1 Cormorant;color:#e8b9b2;opacity:.9}
+.it h3{font:700 18px Manrope;color:#fff;margin:14px 0 8px}
+.it p{color:#c3b2aa;font-size:15px}
+/* how */
+.how{padding:110px 0}
+.stages{display:grid;gap:14px;margin-top:44px;counter-reset:s}
+.sg{border-radius:26px;padding:28px 24px;color:#fff;position:relative;overflow:hidden;min-height:250px;display:flex;flex-direction:column}
+.sg:nth-child(1){background:#a77d76}.sg:nth-child(2){background:#8d665d}.sg:nth-child(3){background:#664c40}.sg:nth-child(4){background:#4b342b}
+.sg .k{width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;font:600 24px Cormorant;margin-bottom:auto}
+.sg h3{font:600 30px/1.05 Cormorant;margin:26px 0 8px}
+.sg p{font-size:15px;color:rgba(255,255,255,.82)}
+/* faq */
+.faq{padding:0 0 110px}
+.faq .grid{display:grid;gap:30px}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{all:unset;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:600 clamp(22px,5vw,27px)/1.2 Cormorant;color:var(--br2)}
+.qa button i{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--br);position:relative;transition:.4s}
+.qa button i::before,.qa button i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--br);transform:translate(-50%,-50%);transition:.4s}
+.qa button i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.qa.op button i{background:var(--br)}.qa.op button i::before,.qa.op button i::after{background:#fff}.qa.op button i::after{transform:translate(-50%,-50%) rotate(0)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.qa.op .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}
+.qa .ans p{color:var(--mut);padding:0 0 24px;max-width:680px}
+/* cta */
+.cta2{padding:0 0 110px}
+.cbox{border-radius:40px;background:linear-gradient(135deg,var(--br) 0%,var(--br2) 100%);color:#fff;padding:60px 26px;position:relative;overflow:hidden;display:grid;gap:30px;align-items:center}
+.cbox::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:1.5px solid rgba(232,185,178,.35)}
+.cbox::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;border:1.5px solid rgba(232,185,178,.25)}
+.cbox h2{color:#fff;margin:0}.cbox h2 em{color:#e8b9b2}
+.cbox p{color:#e5d6d0;font-size:17px;max-width:520px;margin-top:14px}
+.cbox .acts{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+/* contact + footer */
+footer{background:#2f2622;color:#c3b2aa;padding:80px 0 30px;border-radius:40px 40px 0 0}
+footer .grid{display:grid;gap:40px}
+footer .logo img{height:54px;width:auto}
+footer h4{font:700 12px Manrope;letter-spacing:.22em;text-transform:uppercase;color:#e8b9b2;margin-bottom:16px}
+footer a:hover{color:#fff}
+footer .col p,footer .col a{display:block;font-size:15px;margin-bottom:8px}
+footer .map{border-radius:22px;overflow:hidden;height:220px}
+footer .map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) sepia(.25)}
+footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding-top:24px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.4)}
+.wa svg{width:30px;fill:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}.rv.z{transform:scale(.92)}
+.rv.v{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+@media(min-width:900px){
+ .top span:last-child{display:block}
+ nav .links{display:flex}
+ .hero{padding:60px 0 100px}
+ .hero .grid{grid-template-columns:1.15fr .85fr;gap:60px}
+ .sits{grid-template-columns:repeat(3,1fr)}
+ .idf .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+ .quote .q{grid-template-columns:1fr 1fr;align-items:end}
+ .about .grid{grid-template-columns:.9fr 1.1fr;gap:80px}
+ .pillars{grid-template-columns:repeat(3,1fr)}
+ .method .grid{grid-template-columns:.8fr 1.2fr;gap:80px}
+ .method .stick{position:sticky;top:120px;align-self:start}
+ .items{grid-template-columns:repeat(3,1fr)}
+ .stages{grid-template-columns:repeat(4,1fr)}
+ .faq .grid{grid-template-columns:.8fr 1.2fr;gap:80px}
+ .cbox{grid-template-columns:1.3fr .7fr;padding:80px 70px}
+ footer .grid{grid-template-columns:1.2fr .8fr .8fr 1.2fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="top"><div class="wrap"><a href="tel:+522221529996">+52 1 (222) 152 9996</a><span>San Andrés Cholula, Puebla</span></div></div>
+<nav id="nav"><div class="wrap">
+ <a href="#inicio" class="logo"><img src="img/Oki-de-Fuentes-Logo-02.svg" alt="Oki de Fuentes"></a>
+ <div class="links"><a href="#acerca">Acerca</a><a href="#problema">El problema</a><a href="#metodo">El método</a><a href="#programa">El programa</a><a href="#faqs">Preguntas</a></div>
+ <a class="btn p" href="#" data-wa="Hola Oki, me gustaría agendar una valoración.">Agenda ahora</a>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap grid">
+ <div>
+  <span class="eyebrow rv">Coach de bienestar para docentes</span>
+  <h1 style="margin-top:20px"><span class="ln"><span>¿Te sientes</span></span><span class="ln"><span><em>agotado/a</em> por todo</span></span><span class="ln"><span>lo que implica</span></span><span class="ln"><span>ser docente?</span></span></h1>
+  <p class="lead rv d2">Acompañamiento personalizado 1:1 para recuperar bienestar, energía, claridad y equilibrio en tu vida profesional y personal.</p>
+  <div class="cta rv d3">
+   <a class="btn p" href="#" data-wa="Hola Oki, quiero una valoración.">Quiero una valoración <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+   <a class="btn o" href="#ayuda">Conoce cómo puedo ayudarte</a>
+  </div>
+  <div class="chips rv d4">
+   <div class="chip"><b data-n="15">0</b><span>años en el aula</span></div>
+   <div class="chip"><b>1:1</b><span>acompañamiento personalizado</span></div>
+   <div class="chip"><b data-n="10">0</b><span>sesiones de programa</span></div>
+  </div>
+ </div>
+ <div class="photo rv z d2">
+  <div class="arc"></div>
+  <div class="frame"><img src="img/oki-hero.jpg" alt="Oki de Fuentes, coach de bienestar para docentes"></div>
+  <div class="card"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.4-9.3-9.2C1.2 8.6 3.2 5 6.6 5c2 0 3.4 1.1 4.1 2.3h.6C12 6.1 13.4 5 15.4 5c3.4 0 5.4 3.6 3.9 6.8C19 16.6 12 21 12 21z"/></svg></i><div><b>Vuelve a disfrutar la docencia</b><small>y hacer lo que más amas</small></div></div>
+ </div>
+</div></header>
+
+<section class="idf" id="problema"><div class="wrap">
+ <div class="split">
+  <div><span class="eyebrow rv">El problema</span><h2 class="rv d1">¿Te identificas con alguna de <em>estas situaciones?</em></h2></div>
+  <p class="lead rv d2">Toca las que vives hoy. No hay respuestas correctas: es solo un primer momento para mirarte con honestidad.</p>
+ </div>
+ <div class="sits" id="sits">
+  <button class="sit rv d1"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/><path d="M5 10v4"/></svg><b>Agotamiento constante</b></button>
+  <button class="sit rv d2"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></svg><b>No puedo desconectarme</b></button>
+  <button class="sit rv d3"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg><b>Exceso de responsabilidades</b></button>
+  <button class="sit rv d1"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.4-8 9-4.6-.6-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><b>Falta de límites</b></button>
+  <button class="sit rv d2"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><path d="M3 4v16h18"/><path d="M7 8l4 4 3-3 6 6"/></svg><b>Pérdida de motivación</b></button>
+  <button class="sit rv d3"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>No tengo tiempo para mí</b></button>
+ </div>
+ <div class="verdict rv"><div class="meter"><i id="meter"></i></div><p id="vtxt">Elige las situaciones que vives para ver cómo puedo acompañarte.</p><a class="btn w" id="vbtn" href="#">Quiero una valoración <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></section>
+
+<section class="quote"><div class="wrap q">
+ <div class="big rv">No necesitas hacer más. Solo necesitas encontrar <em>una manera más sostenible</em> de vivir y trabajar.</div>
+ <p class="rv d2">Cuidar tu bienestar no significa abandonar tu vocación, sino aprender a vivirla de una manera más saludable y sostenible, sin dejar de ser el o la docente comprometida que eres. Adquiere y desarrolla las herramientas que te permitirán vivir una vida más plena.</p>
+</div></section>
+
+<section class="about" id="acerca"><div class="wrap grid">
+ <div class="pic rv l"><div class="img"><img src="img/oki-acerca.jpg" alt="Oki de Fuentes"></div><div class="badge"><b data-n="15">0</b><span>AÑOS DE DOCENCIA</span></div></div>
+ <div>
+  <span class="eyebrow rv">Acerca de mí</span>
+  <div class="name rv d1">Oki de Fuentes</div>
+  <div class="role rv d1">Coach de bienestar</div>
+  <p class="bio rv d2">Conozco la realidad docente desde dentro: cuento con 15 años de experiencia en el aula y una larga formación en coaching con el muy conocido Juan Gaitán. Gracias a eso hoy acompaño a docentes con empatía, herramientas prácticas y un proceso personalizado para ayudarlos a recuperar bienestar, claridad y equilibrio en su vida.</p>
+  <div class="feats">
+   <div class="feat rv d2"><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></i><div><b>Experiencia docente real de 15 años</b><span>Entiendo lo que vives y con lo que luchas cada día.</span></div></div>
+   <div class="feat rv d3"><i><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16l4-6 4 3 4-7"/></svg></i><div><b>Metodología práctica basada en soluciones</b><span>Un método práctico para pasar de la intención a la transformación.</span></div></div>
+   <div class="feat rv d4"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9.2C1.2 8.6 3.2 5 6.6 5c2 0 3.4 1.1 4.1 2.3h.6C12 6.1 13.4 5 15.4 5c3.4 0 5.4 3.6 3.9 6.8C19 16.6 12 21 12 21z"/></svg></i><div><b>Enfoque humano y empático</b><span>Te prometo que serás escuchado/a y comprendido/a sin juicios antes de que juntos busquemos una solución.</span></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="help" id="ayuda"><div class="wrap">
+ <span class="eyebrow rv">Programa de acompañamiento personalizado 1 a 1</span>
+ <h2 class="rv d1">¿Cómo puedo <em>ayudarte?</em></h2>
+ <div class="pillars">
+  <article class="pil rv d1"><div class="im"><img src="img/bienestar.jpg" alt="Bienestar"><span>01</span></div><div class="tx"><h3>Bienestar</h3><p>Recupera energía, reconecta contigo y aprende formas sostenibles de cuidar tu bienestar para disfrutar más tu vida, tu profesión y lo que realmente importa.</p></div></article>
+  <article class="pil rv d2"><div class="im"><img src="img/claridad.jpg" alt="Claridad"><span>02</span></div><div class="tx"><h3>Claridad</h3><p>Ordena lo que hoy te abruma, identifica prioridades y toma decisiones con mayor claridad para avanzar hacia una vida más consciente, intencional y sostenible.</p></div></article>
+  <article class="pil rv d3"><div class="im"><img src="img/equilibrio.jpg" alt="Equilibrio"><span>03</span></div><div class="tx"><h3>Equilibrio</h3><p>Integra trabajo, familia y vida personal con límites, hábitos y decisiones que te permitan vivir con mayor calma, control y equilibrio, sin dejarte al final.</p></div></article>
+ </div>
+</div></section>
+
+<section class="method" id="metodo"><div class="wrap grid">
+ <div class="stick"><span class="eyebrow rv">El método</span><h2 class="rv d1">Un proceso pensado en <em>tus circunstancias.</em></h2><p class="lead rv d2" style="margin-top:18px">Un acompañamiento estructurado para comprender lo que vives y avanzar hacia cambios que puedas sostener.</p></div>
+ <div class="tl" id="tl"><div class="fill" id="fill"></div>
+  <div class="st"><small>PASO 01</small><h3>Valoración</h3><p>Partimos de tu realidad actual: escuchamos qué está pasando, qué te preocupa y qué está afectando tu bienestar para identificar prioridades concretas.</p></div>
+  <div class="st"><small>PASO 02</small><h3>Objetivos</h3><p>Definimos contigo objetivos claros, realistas y conectados con tu vida, para que sepas qué quieres cambiar y hacia dónde dirigir tus esfuerzos.</p></div>
+  <div class="st"><small>PASO 03</small><h3>Acompañamiento</h3><p>Te acompaño paso a paso con herramientas prácticas, escucha y orientación adaptadas a tu situación, para convertir lo trabajado en acciones reales.</p></div>
+  <div class="st"><small>PASO 04</small><h3>Seguimiento</h3><p>Revisamos tus avances, dificultades y aprendizajes para ajustar estrategias, reconocer lo que funciona y fortalecer cambios que puedas sostener.</p></div>
+ </div>
+</div></section>
+
+<section class="prog" id="programa"><div class="wrap">
+ <span class="eyebrow rv">Programa 1:1</span>
+ <h2 class="rv d1">¿Qué incluye el <em>acompañamiento?</em></h2>
+ <div class="items">
+  <div class="it rv d1"><div class="n">01</div><h3>Sesiones personalizadas 1:1</h3><p>Cada sesión se adapta a lo que estás viviendo. No recibes una fórmula genérica: trabajamos sobre tus retos, necesidades y objetivos para que cada encuentro sea relevante, práctico y conectado con tu realidad personal y profesional.</p></div>
+  <div class="it rv d2"><div class="n">02</div><h3>Objetivos alineados a tu realidad</h3><p>Tus objetivos no se definen desde un modelo ideal, sino desde tu vida, necesidades, responsabilidades y prioridades. Juntos establecemos metas realistas, relevantes y alcanzables, que tengan sentido para ti y puedan traducirse en cambios concretos.</p></div>
+  <div class="it rv d3"><div class="n">03</div><h3>Herramientas prácticas y efectivas</h3><p>Aprende herramientas prácticas para trabajar bienestar, hábitos, organización y comunicación. Cada recurso está pensado para llevar lo aprendido a situaciones reales, tomar mejores decisiones y convertir nuevas ideas en acciones cotidianas.</p></div>
+  <div class="it rv d1"><div class="n">04</div><h3>Acompañamiento cercano y humano</h3><p>Encuentra un espacio de confianza donde puedas hablar con libertad, sentirte escuchado y avanzar sin juicios. El acompañamiento combina empatía, respeto y orientación práctica, respetando siempre tu ritmo, tus circunstancias y tus necesidades.</p></div>
+  <div class="it rv d2"><div class="n">05</div><h3>Recursos y ejercicios aplicables</h3><p>Recibirás ejercicios y recursos pensados para aplicar entre sesiones, observar lo que ocurre y practicar nuevas formas de responder. Así, lo trabajado no se queda en la conversación: se convierte en acciones que puedes incorporar a tu vida.</p></div>
+  <div class="it rv d3"><div class="n">06</div><h3>Seguimiento y retroalimentación</h3><p>Damos seguimiento a lo que ocurre entre sesiones, revisamos avances, dificultades y aprendizajes, y ajustamos el camino cuando sea necesario. Así, el proceso permanece conectado con tus objetivos y con los cambios que realmente estás experimentando.</p></div>
+ </div>
+</div></section>
+
+<section class="how" id="como"><div class="wrap">
+ <span class="eyebrow rv">Cómo funciona</span>
+ <h2 class="rv d1">Conoce las etapas <em>del proceso.</em></h2>
+ <div class="stages">
+  <div class="sg rv d1"><span class="k">1</span><h3>Solicita tu valoración</h3><p>Iniciamos con una valoración para conocer tu situación, escuchar qué estás viviendo e identificar qué áreas están afectando más tu bienestar.</p></div>
+  <div class="sg rv d2"><span class="k">2</span><h3>Conversamos</h3><p>Conversamos sobre lo que hoy te preocupa, tus circunstancias y aquello que quieres cambiar, resolvemos dudas y confirmamos si el acompañamiento es adecuado para ti.</p></div>
+  <div class="sg rv d3"><span class="k">3</span><h3>Definimos objetivos</h3><p>Definimos objetivos concretos y realistas, alineados con tu situación y tus prioridades, para que el proceso tenga una dirección clara.</p></div>
+  <div class="sg rv d4"><span class="k">4</span><h3>Iniciamos el proceso</h3><p>Iniciamos un acompañamiento personalizado con herramientas y acciones adaptadas a tus objetivos, avanzando paso a paso y ajustando el proceso a tu realidad.</p></div>
+ </div>
+</div></section>
+
+<section class="faq" id="faqs"><div class="wrap grid">
+ <div><span class="eyebrow rv">Preguntas frecuentes</span><h2 class="rv d1">Resolvemos tus <em>dudas.</em></h2></div>
+ <div class="rv d2" id="faq">
+  <div class="qa"><button>¿Para quién es el programa de coaching 1:1?<i></i></button><div class="ans"><div><p>Está pensado principalmente para docentes que quieren recuperar bienestar, claridad, energía y equilibrio sin dejar de lado su vida profesional. Puede ser especialmente útil si estás viviendo sobrecarga, dificultad para poner límites, problemas de organización, desgaste o pérdida de motivación.</p></div></div></div>
+  <div class="qa"><button>¿Qué problemas puedo trabajar durante el proceso?<i></i></button><div class="ans"><div><p>El acompañamiento se adapta a tu situación. Puedes trabajar temas relacionados con bienestar emocional, organización, hábitos, comunicación, límites, estrés, equilibrio entre vida personal y profesional o dificultades relacionadas con tu experiencia como docente.</p></div></div></div>
+  <div class="qa"><button>¿Cuántas sesiones incluye el programa?<i></i></button><div class="ans"><div><p>El programa de acompañamiento está estructurado en 10 sesiones. La duración y dinámica de cada encuentro se explican durante la valoración para que conozcas claramente cómo funciona el proceso antes de comenzar.</p></div></div></div>
+  <div class="qa"><button>¿El coaching es lo mismo que una terapia psicológica?<i></i></button><div class="ans"><div><p>No. El coaching y la terapia tienen objetivos y alcances diferentes. Este programa está orientado al acompañamiento, la definición de objetivos, la aplicación de herramientas y la búsqueda de cambios concretos en tu vida cotidiana. Si una situación requiere atención psicológica o clínica, el coaching no pretende sustituirla.</p></div></div></div>
+  <div class="qa"><button>¿Qué pasa si no tengo tiempo para hacer coaching?<i></i></button><div class="ans"><div><p>Precisamente una de las finalidades del acompañamiento es ayudarte a recuperar claridad sobre cómo estás utilizando tu tiempo, energía y atención. No se trata simplemente de agregar más actividades a tu agenda, sino de identificar qué necesitas cambiar y encontrar estrategias que puedas integrar de manera realista en tu vida.</p></div></div></div>
+ </div>
+</div></section>
+
+<section class="cta2"><div class="wrap"><div class="cbox">
+ <div><h2 class="rv">No tienes que seguir cargando todo <em>tú solo/a.</em></h2><p class="rv d1">Da el primer paso para recuperar bienestar, claridad y equilibrio en tu vida. Vuelve a disfrutar de hacer lo que más amas.</p></div>
+ <div class="acts rv d2"><a class="btn w" href="#" data-wa="Hola Oki, me gustaría agendar mi valoración.">Agenda tu valoración <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+</div></div></section>
+
+<footer id="contacto"><div class="wrap">
+ <div class="grid">
+  <div class="col"><a class="logo" href="#inicio"><img src="img/Oki-de-Fuentes-Logo-Footer-01.svg" alt="Oki de Fuentes"></a><p style="margin-top:18px">Soy Coach de Bienestar para Docentes. Cuento con 15 años de experiencia en docencia. Mi acompañamiento 1:1 combina empatía, personalización y herramientas prácticas para ayudar a recuperar el bienestar, la claridad y el equilibrio.</p></div>
+  <div class="col"><h4>Enlaces</h4><a href="#inicio">Inicio</a><a href="#acerca">Acerca</a><a href="#problema">El problema</a><a href="#como">Cómo funciona</a><a href="#faqs">Preguntas</a></div>
+  <div class="col"><h4>Contacto</h4><a href="tel:+522221529996">+52 1 (222) 152 9996</a><a href="mailto:hola@okidefuentes.com">hola@okidefuentes.com</a><p>C. 14 Pte. 111, Loc. 11, San Juan Aquiahuac, 72810 San Andrés Cholula, Puebla, México.</p></div>
+  <div class="col"><h4>Ubicación</h4><div class="map"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=C.%2014%20Pte.%20111%20San%20Juan%20Aquiahuac%20San%20Andr%C3%A9s%20Cholula&z=15&output=embed"></iframe></div></div>
+ </div>
+ <div class="bottom"><span>© 2026 Oki de Fuentes.</span><span><a href="#">Política de Privacidad</a> &nbsp;·&nbsp; <a href="#">Términos del Servicio</a></span></div>
+</div></footer>
+
+<a class="wa" href="#" data-wa="Hola Oki, me gustaría información sobre el acompañamiento." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1z"/></svg></a>
+
+<script>
+const WA='5212221529996',wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+requestAnimationFrame(()=>setTimeout(()=>document.body.classList.add('ready'),120));
+document.querySelectorAll('.hero h1 .ln span').forEach((s,i)=>s.style.transitionDelay=(.15+i*.12)+'s');
+const nav=document.getElementById('nav'),bar=document.getElementById('bar'),tl=document.getElementById('tl'),fill=document.getElementById('fill');
+function onScroll(){nav.classList.toggle('sc',scrollY>10);bar.style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%';
+ const r=tl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));fill.style.height=(p*(r.height-12))+'px';
+ tl.querySelectorAll('.st').forEach(s=>{const sr=s.getBoundingClientRect();s.classList.toggle('v',sr.top<innerHeight*.6)})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+function count(el){const n=+el.dataset.n,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=Math.round(n*e);if(k<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('v');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// situaciones
+const MSG=['Elige las situaciones que vives para ver cómo puedo acompañarte.','Reconocerlo ya es un primer paso. Podemos trabajarlo juntos, a tu ritmo.','Es más común de lo que crees entre docentes, y tiene solución con un plan claro.','Estás cargando mucho. Una valoración te ayudará a ordenar prioridades y recuperar energía.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Mereces un espacio para ti. Da el primer paso hoy: no tienes que seguir cargando todo tú solo/a.'];
+const sits=[...document.querySelectorAll('.sit')],vt=document.getElementById('vtxt'),mt=document.getElementById('meter'),vb=document.getElementById('vbtn');
+function upd(){const on=sits.filter(s=>s.classList.contains('on'));mt.style.width=(on.length/6*100)+'%';vt.style.opacity=0;setTimeout(()=>{vt.textContent=MSG[on.length];vt.style.transition='opacity .4s';vt.style.opacity=1},150);
+ vb.href=wa('Hola Oki, me gustaría una valoración.'+(on.length?' Me identifico con: '+on.map(s=>s.querySelector('b').textContent.toLowerCase()).join(', ')+'.':''));vb.target='_blank'}
+sits.forEach(s=>s.onclick=()=>{s.classList.toggle('on');upd()});upd();
+// faq
+document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('op');document.querySelectorAll('.qa').forEach(x=>x.classList.remove('op'));if(!o)q.classList.add('op')});
+document.querySelector('.qa').classList.add('op');
+// glow on program items
+document.querySelectorAll('.it').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+</script>
+</body>
+</html>
