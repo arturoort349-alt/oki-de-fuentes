@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Oki de Fuentes · Coach de Bienestar para Docentes</title>
-<meta name="description" content="Acompañamiento personalizado 1:1 para docentes: recupera bienestar, energía, claridad y equilibrio en tu vida profesional y personal. Cholula, Puebla.">
+<title>Oki de Fuentes · Coach de Crecimiento Personal y Bienestar Emocional</title>
+<meta name="description" content="Coaching 1:1 de crecimiento personal y bienestar emocional: Lidera tu vida, Mujer 40+, Diferentemente yo (mujeres con TDAH) y Docente en equilibrio. San Andrés Cholula, Puebla.">
 <link rel="icon" href="img/Oki-de-Fuentes-AppleIcon-01.png">
 <link rel="apple-touch-icon" href="img/Oki-de-Fuentes-AppleIcon-01.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,8 +53,8 @@ nav .btn{padding:12px 20px;font-size:14px}
 .hero .grid{display:grid;gap:34px;align-items:center}
 .hero h1{font:600 clamp(46px,12.5vw,80px)/1 Cormorant;letter-spacing:-.025em;color:var(--br2)}
 .hero h1 em{font-style:italic;color:var(--rose)}
-.hero h1 .ln{display:block;overflow:hidden}
-.hero h1 .ln span{display:inline-block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .ln span{display:inline-block;transform:translateY(125%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
 .ready .hero h1 .ln span{transform:none}
 .hero .lead{margin:24px 0 30px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -118,6 +118,60 @@ nav .btn{padding:12px 20px;font-size:14px}
 .feat svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .feat b{display:block;font-size:16px;color:var(--br2)}
 .feat span{font-size:14.5px;color:var(--mut)}
+.feat{cursor:pointer;position:relative}
+.feat .pl{position:absolute;right:16px;top:18px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);transition:.4s}
+.feat .pl::before,.feat .pl::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--br);transform:translate(-50%,-50%);transition:.4s}
+.feat .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.feat.op .pl{background:var(--br);border-color:var(--br)}.feat.op .pl::before,.feat.op .pl::after{background:#fff}.feat.op .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.feat>div{padding-right:30px}
+.feat .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1)}
+.feat.op .more{grid-template-rows:1fr}
+.feat .more>p{overflow:hidden;font-size:15px;color:var(--ink);opacity:.82}
+.feat.op .more>p{padding-top:10px}
+.feat.op{border-color:var(--rose);background:#fffdfc}
+.about .tap{font-size:12.5px;font-weight:700;color:var(--rose);letter-spacing:.06em;margin:-10px 0 14px;display:flex;align-items:center;gap:8px}
+/* programas */
+.pgs-sec{padding:110px 0 100px}
+.pgs-head{display:grid;gap:22px}
+.find{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:34px 0 28px}
+.find>span{font:italic 600 24px Cormorant;color:var(--br2);margin-right:6px}
+.find button{all:unset;cursor:pointer;padding:11px 18px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font:600 14px Manrope;color:var(--mut);transition:.35s}
+.find button:hover{border-color:var(--rose);color:var(--br2);transform:translateY(-2px)}
+.find button.on{background:var(--br);border-color:var(--br);color:#fff;box-shadow:0 10px 26px rgba(102,76,64,.28)}
+.pgs{display:grid;gap:12px}
+.pg{background:var(--c);color:#fff;border-radius:28px;position:relative;overflow:hidden;isolation:isolate}
+.pg::before{content:"";position:absolute;right:-110px;top:-110px;width:300px;height:300px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);z-index:-1;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pg::after{content:"";position:absolute;right:-50px;top:-50px;width:180px;height:180px;border-radius:50%;border:1.5px solid rgba(255,255,255,.16);z-index:-1;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.pg.on::before{transform:scale(1.25)}.pg.on::after{transform:scale(1.4)}
+.pg .ghost{position:absolute;right:18px;bottom:-34px;font:600 190px/1 Cormorant;color:rgba(255,255,255,.07);z-index:-1;pointer-events:none;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.pg.on .ghost{transform:translateY(-14px)}
+.pg .ghost{opacity:0;transition:opacity .5s,transform 1s cubic-bezier(.2,.8,.2,1)}.pg.on .ghost{opacity:1;transition-delay:.4s}
+.pg-h{all:unset;cursor:pointer;display:flex;align-items:center;gap:16px;width:100%;box-sizing:border-box;padding:22px 22px}
+.pg-n{font:600 30px/1 Cormorant;color:#f3d6d1;flex:none}
+.pg-ht{flex:1}
+.pg-t{display:block;font:600 27px/1.05 Cormorant}
+.pg-s{display:block;font-size:13px;font-weight:600;color:rgba(255,255,255,.75);margin-top:3px}
+.pg-x{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);position:relative;transition:.4s}
+.pg-x::before,.pg-x::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:#fff;transform:translate(-50%,-50%);transition:.4s}
+.pg-x::after{transform:translate(-50%,-50%) rotate(90deg)}
+.pg.on .pg-x{background:#fff}.pg.on .pg-x::before,.pg.on .pg-x::after{background:var(--c)}.pg.on .pg-x::after{transform:translate(-50%,-50%) rotate(0)}
+.pg-v{display:none}
+.pg-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.8,.2,1)}
+.pg.on .pg-b{grid-template-rows:1fr}
+.pg-in{overflow:hidden}
+.pg-in>div{padding:0 22px 26px}
+@media(max-width:899px){.pg-in .pg-n,.pg-tag{display:none}.pg p{margin-top:0}}
+.pg-ic{width:58px;height:58px;border-radius:18px;background:rgba(255,255,255,.14);display:grid;place-items:center;margin-bottom:18px}
+.pg-ic svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pg-tag{font:700 11.5px Manrope;letter-spacing:.22em;text-transform:uppercase;color:#f3d6d1}
+.pg h3{display:none;font:600 clamp(44px,5vw,64px)/.98 Cormorant;letter-spacing:-.02em;margin:10px 0 14px}
+.pg p{font-size:16px;color:rgba(255,255,255,.88);max-width:440px;margin:8px 0 24px}
+.pg .btn.w{color:var(--c)}
+.pg .btn.w .ar{background:var(--blush)}
+.pg.pulse{animation:pulse .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes pulse{40%{box-shadow:0 0 0 10px rgba(189,139,139,.35)}100%{box-shadow:0 0 0 0 rgba(189,139,139,0)}}
+.pgs-note{margin-top:26px;font-size:15px;color:var(--mut);display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.pgs-note a{font-weight:700;color:var(--br);border-bottom:1.5px solid var(--rose);padding-bottom:2px}
 /* help */
 .help{padding:100px 0;background:var(--blush);border-radius:40px}
 .pillars{display:grid;gap:18px;margin-top:44px}
@@ -216,38 +270,56 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding
  .faq .grid{grid-template-columns:.8fr 1.2fr;gap:80px}
  .cbox{grid-template-columns:1.3fr .7fr;padding:80px 70px}
  footer .grid{grid-template-columns:1.2fr .8fr .8fr 1.2fr}
+ .pgs-head{grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+ .pgs{display:flex;height:540px;gap:14px}
+ .pg{flex:1;min-width:0;transition:flex .9s cubic-bezier(.2,.8,.2,1),box-shadow .5s;border-radius:32px}
+ .pg.on{flex:3.6;box-shadow:0 34px 80px rgba(75,52,43,.25)}
+ .pg-h{position:absolute;inset:0;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:30px 26px;transition:opacity .35s}
+ .pg-ht,.pg-x{display:none}
+ .pg-v{display:block;writing-mode:vertical-rl;transform:rotate(180deg);font:600 32px/1.1 Cormorant;white-space:nowrap}
+ .pg-v small{display:block;font:700 10.5px/1 Manrope;letter-spacing:.2em;text-transform:uppercase;color:#f3d6d1;margin-left:14px}
+ .pg:not(.on):hover{flex:1.25}
+ .pg.on .pg-h{opacity:0;pointer-events:none}
+ .pg-b{display:block;position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .4s}
+ .pg.on .pg-b{opacity:1;pointer-events:auto;transition:opacity .6s .35s}
+ .pg-in{height:100%}
+ .pg-in>div{height:100%;min-width:520px;padding:44px 48px;display:flex;flex-direction:column;justify-content:flex-end}
+ .pg-in .pg-n{position:absolute;top:40px;left:48px;font-size:40px}
+ .pg-ic{position:absolute;top:34px;right:40px;margin:0}
+ .pg h3{display:block}
+ .pg p{font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}}
 </style>
 </head>
 <body>
 <div id="bar"></div>
-<div class="top"><div class="wrap"><a href="tel:+522221529996">+52 1 (222) 152 9996</a><span>San Andrés Cholula, Puebla</span></div></div>
+<div class="top"><div class="wrap"><a href="mailto:hello@okidefuentes.com">hello@okidefuentes.com</a><span>San Andrés Cholula, Puebla</span></div></div>
 <nav id="nav"><div class="wrap">
  <a href="#inicio" class="logo"><img src="img/Oki-de-Fuentes-Logo-02.svg" alt="Oki de Fuentes"></a>
- <div class="links"><a href="#acerca">Acerca</a><a href="#problema">El problema</a><a href="#metodo">El método</a><a href="#programa">El programa</a><a href="#faqs">Preguntas</a></div>
+ <div class="links"><a href="#programas">Programas</a><a href="#acerca">Acerca</a><a href="#metodo">El método</a><a href="#programa">Qué incluye</a><a href="#faqs">Preguntas</a></div>
  <a class="btn p" href="#" data-wa="Hola Oki, me gustaría agendar una valoración.">Agenda ahora</a>
 </div></nav>
 
 <header class="hero" id="inicio"><div class="wrap grid">
  <div>
-  <span class="eyebrow rv">Coach de bienestar para docentes</span>
-  <h1 style="margin-top:20px"><span class="ln"><span>¿Te sientes</span></span><span class="ln"><span><em>agotado/a</em> por todo</span></span><span class="ln"><span>lo que implica</span></span><span class="ln"><span>ser docente?</span></span></h1>
-  <p class="lead rv d2">Acompañamiento personalizado 1:1 para recuperar bienestar, energía, claridad y equilibrio en tu vida profesional y personal.</p>
+  <span class="eyebrow rv">Coach de crecimiento personal</span>
+  <h1 style="margin-top:20px"><span class="ln"><span>Tu vida puede</span></span><span class="ln"><span>ser <em>diferente.</em></span></span><span class="ln"><span>El cambio</span></span><span class="ln"><span>comienza <em>contigo.</em></span></span></h1>
+  <p class="lead rv d2">No importa en qué etapa te encuentres ni cuáles sean los desafíos que estés atravesando. Siempre puedes desarrollar nuevas herramientas, descubrir tus fortalezas y encontrar otras maneras de vivir tu día a día.</p>
   <div class="cta rv d3">
    <a class="btn p" href="#" data-wa="Hola Oki, quiero una valoración.">Quiero una valoración <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-   <a class="btn o" href="#ayuda">Conoce cómo puedo ayudarte</a>
+   <a class="btn o" href="#programas">Conoce mis programas</a>
   </div>
   <div class="chips rv d4">
-   <div class="chip"><b data-n="15">0</b><span>años en el aula</span></div>
+   <div class="chip"><b data-n="4">0</b><span>programas de coaching</span></div>
    <div class="chip"><b>1:1</b><span>acompañamiento personalizado</span></div>
-   <div class="chip"><b data-n="10">0</b><span>sesiones de programa</span></div>
+   <div class="chip"><b>PEB</b><span>coach certificada</span></div>
   </div>
  </div>
  <div class="photo rv z d2">
   <div class="arc"></div>
-  <div class="frame"><img src="img/oki-hero.jpg" alt="Oki de Fuentes, coach de bienestar para docentes"></div>
-  <div class="card"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.4-9.3-9.2C1.2 8.6 3.2 5 6.6 5c2 0 3.4 1.1 4.1 2.3h.6C12 6.1 13.4 5 15.4 5c3.4 0 5.4 3.6 3.9 6.8C19 16.6 12 21 12 21z"/></svg></i><div><b>Vuelve a disfrutar la docencia</b><small>y hacer lo que más amas</small></div></div>
+  <div class="frame"><img src="img/oki-hero.jpg" alt="Oki de Fuentes, coach de crecimiento personal y bienestar emocional"></div>
+  <div class="card"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.4-9.3-9.2C1.2 8.6 3.2 5 6.6 5c2 0 3.4 1.1 4.1 2.3h.6C12 6.1 13.4 5 15.4 5c3.4 0 5.4 3.6 3.9 6.8C19 16.6 12 21 12 21z"/></svg></i><div><b>Una vida más consciente</b><small>y alineada con lo que necesitas</small></div></div>
  </div>
 </div></header>
 
@@ -269,7 +341,72 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding
 
 <section class="quote"><div class="wrap q">
  <div class="big rv">No necesitas hacer más. Solo necesitas encontrar <em>una manera más sostenible</em> de vivir y trabajar.</div>
- <p class="rv d2">Cuidar tu bienestar no significa abandonar tu vocación, sino aprender a vivirla de una manera más saludable y sostenible, sin dejar de ser el o la docente comprometida que eres. Adquiere y desarrolla las herramientas que te permitirán vivir una vida más plena.</p>
+ <p class="rv d2">Mi propósito es acompañarte en ese proceso de crecimiento, autoconocimiento y bienestar, para que puedas construir una vida más consciente, satisfactoria y alineada con lo que realmente necesitas.</p>
+</div></section>
+
+<section class="pgs-sec" id="programas"><div class="wrap">
+ <div class="pgs-head">
+  <div><span class="eyebrow rv">Mis programas de coaching</span><h2 class="rv d1">Un camino para <em>cada etapa</em> de tu vida.</h2></div>
+  <p class="lead rv d2">Elige lo que hoy quieres para ti y descubre el programa pensado para acompañarte.</p>
+ </div>
+ <div class="find rv d2" id="find">
+  <span>Hoy quiero…</span>
+  <button data-k="0" class="on">Crecer y liderar mi vida</button>
+  <button data-k="1">Reconectar conmigo a mis 40+</button>
+  <button data-k="2">Entender mi TDAH</button>
+  <button data-k="3">Recuperar el equilibrio como docente</button>
+ </div>
+ <div class="pgs rv" id="pgs">
+  <article class="pg on" style="--c:#a77d76">
+   <button class="pg-h" aria-expanded="true"><span class="pg-n">01</span><span class="pg-ht"><span class="pg-t">Lidera tu vida</span><span class="pg-s">Coaching de crecimiento personal</span></span><span class="pg-x"></span><span class="pg-v">Lidera tu vida<small>Crecimiento personal</small></span></button>
+   <div class="pg-b"><div class="pg-in"><div>
+    <span class="pg-n">01</span>
+    <span class="pg-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg></span>
+    <span class="pg-tag">Coaching de crecimiento personal</span>
+    <h3>Lidera tu vida</h3>
+    <p>Un programa para fortalecer tu autoestima, desarrollar hábitos poderosos, establecer objetivos, mejorar tus relaciones y construir una vida más plena y satisfactoria.</p>
+    <div><a class="btn w" href="#" data-wa="Hola Oki, me interesa el programa Lidera tu vida.">Me interesa <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+   </div></div></div>
+   <span class="ghost">01</span>
+  </article>
+  <article class="pg" style="--c:#8d665d">
+   <button class="pg-h" aria-expanded="false"><span class="pg-n">02</span><span class="pg-ht"><span class="pg-t">Mujer 40+</span><span class="pg-s">Coaching para mujeres de 40 años y más</span></span><span class="pg-x"></span><span class="pg-v">Mujer 40+<small>Mujeres de 40 y más</small></span></button>
+   <div class="pg-b"><div class="pg-in"><div>
+    <span class="pg-n">02</span>
+    <span class="pg-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></span>
+    <span class="pg-tag">Coaching para mujeres de 40 años y más</span>
+    <h3>Mujer 40+</h3>
+    <p>Un espacio para reconectar contigo misma, recuperar tu protagonismo, redefinir tus prioridades y abrirte a nuevas posibilidades.</p>
+    <div><a class="btn w" href="#" data-wa="Hola Oki, me interesa el programa Mujer 40+.">Me interesa <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+   </div></div></div>
+   <span class="ghost">02</span>
+  </article>
+  <article class="pg" style="--c:#664c40">
+   <button class="pg-h" aria-expanded="false"><span class="pg-n">03</span><span class="pg-ht"><span class="pg-t">Diferentemente yo</span><span class="pg-s">Coaching para mujeres con TDAH</span></span><span class="pg-x"></span><span class="pg-v">Diferentemente yo<small>Mujeres con TDAH</small></span></button>
+   <div class="pg-b"><div class="pg-in"><div>
+    <span class="pg-n">03</span>
+    <span class="pg-ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg></span>
+    <span class="pg-tag">Coaching para mujeres con TDAH</span>
+    <h3>Diferentemente yo</h3>
+    <p>Un proceso para (re) conocerte, comprender tu manera de funcionar y desarrollar herramientas para vivir con mayor bienestar, confianza y autenticidad.</p>
+    <div><a class="btn w" href="#" data-wa="Hola Oki, me interesa el programa Diferentemente yo.">Me interesa <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+   </div></div></div>
+   <span class="ghost">03</span>
+  </article>
+  <article class="pg" style="--c:#4b342b">
+   <button class="pg-h" aria-expanded="false"><span class="pg-n">04</span><span class="pg-ht"><span class="pg-t">Docente en equilibrio</span><span class="pg-s">Coaching para docentes</span></span><span class="pg-x"></span><span class="pg-v">Docente en equilibrio<small>Para docentes</small></span></button>
+   <div class="pg-b"><div class="pg-in"><div>
+    <span class="pg-n">04</span>
+    <span class="pg-ic"><svg viewBox="0 0 24 24"><path d="M2 6c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v13c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1V6z"/><path d="M12 7v13"/></svg></span>
+    <span class="pg-tag">Coaching para docentes</span>
+    <h3>Docente en equilibrio</h3>
+    <p>Un espacio para recuperar la motivación, fortalecer el bienestar emocional y desarrollar herramientas para afrontar los desafíos de la vida profesional y personal.</p>
+    <div><a class="btn w" href="#" data-wa="Hola Oki, me interesa el programa Docente en equilibrio.">Me interesa <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+   </div></div></div>
+   <span class="ghost">04</span>
+  </article>
+ </div>
+ <p class="pgs-note rv">¿No sabes cuál es para ti? <a href="#" data-wa="Hola Oki, me gustaría una valoración para saber qué programa es para mí.">Agenda una valoración y te ayudo a descubrirlo</a></p>
 </div></section>
 
 <section class="about" id="acerca"><div class="wrap grid">
@@ -277,12 +414,13 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding
  <div>
   <span class="eyebrow rv">Acerca de mí</span>
   <div class="name rv d1">Oki de Fuentes</div>
-  <div class="role rv d1">Coach de bienestar</div>
-  <p class="bio rv d2">Conozco la realidad docente desde dentro: cuento con 15 años de experiencia en el aula y una larga formación en coaching con el muy conocido Juan Gaitán. Gracias a eso hoy acompaño a docentes con empatía, herramientas prácticas y un proceso personalizado para ayudarlos a recuperar bienestar, claridad y equilibrio en su vida.</p>
-  <div class="feats">
-   <div class="feat rv d2"><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></i><div><b>Experiencia docente real de 15 años</b><span>Entiendo lo que vives y con lo que luchas cada día.</span></div></div>
-   <div class="feat rv d3"><i><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M6 16l4-6 4 3 4-7"/></svg></i><div><b>Metodología práctica basada en soluciones</b><span>Un método práctico para pasar de la intención a la transformación.</span></div></div>
-   <div class="feat rv d4"><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9.2C1.2 8.6 3.2 5 6.6 5c2 0 3.4 1.1 4.1 2.3h.6C12 6.1 13.4 5 15.4 5c3.4 0 5.4 3.6 3.9 6.8C19 16.6 12 21 12 21z"/></svg></i><div><b>Enfoque humano y empático</b><span>Te prometo que serás escuchado/a y comprendido/a sin juicios antes de que juntos busquemos una solución.</span></div></div>
+  <div class="role rv d1">Coach de crecimiento personal y bienestar emocional</div>
+  <p class="bio rv d2">Soy coach de crecimiento personal y bienestar emocional. Mi formación como coach nace de una combinación de experiencia profesional y vivencias personales.</p>
+  <p class="tap rv d2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Toca cada punto para conocer mi historia</p>
+  <div class="feats" id="feats">
+   <div class="feat rv d2" tabindex="0" role="button" aria-expanded="false"><span class="pl"></span><i><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></i><div><b>15 años como docente</b><span>Experiencia en relaciones humanas, comunicación y empatía.</span><div class="more"><p>Durante 15 años trabajé como docente, una profesión que me permitió conocer de cerca situaciones de mucho estrés y comprender los retos emocionales que enfrentan quienes forman parte de una comunidad educativa. Trabajé estrechamente con alumnos, familias y compañeros, desarrollando una amplia experiencia en relaciones humanas, comunicación, empatía y acompañamiento.</p></div></div></div>
+   <div class="feat rv d3" tabindex="0" role="button" aria-expanded="false"><span class="pl"></span><i><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M9 14.5L7.5 22l4.5-2.5 4.5 2.5-1.5-7.5"/><path d="M9.5 9l1.8 1.8L14.5 7.5"/></svg></i><div><b>Coach certificada por el PEB</b><span>Programa Estratégico de Bienestar.</span><div class="more"><p>Soy coach certificada por el Programa Estratégico de Bienestar (PEB), lo cual me proporcionó herramientas para acompañar a otras personas en sus procesos de crecimiento y bienestar.<span id="peb"></span></p></div></div></div>
+   <div class="feat rv d4" tabindex="0" role="button" aria-expanded="false"><span class="pl"></span><i><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg></i><div><b>Neurodivergente, 40+ y con TDAH</b><span>Abrazo mi manera diferente de ser y funcionar.</span><div class="more"><p>También soy una mujer neurodivergente de más de 40 años, diagnosticada con TDAH. A lo largo de mi vida he aprendido a comprender mi manera diferente de ser y funcionar, a desarrollar herramientas que me ayudan en el día a día y, sobre todo, a aceptar y abrazar mi neurodiversidad.</p></div></div></div>
   </div>
  </div>
 </div></section>
@@ -334,8 +472,8 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding
 <section class="faq" id="faqs"><div class="wrap grid">
  <div><span class="eyebrow rv">Preguntas frecuentes</span><h2 class="rv d1">Resolvemos tus <em>dudas.</em></h2></div>
  <div class="rv d2" id="faq">
-  <div class="qa"><button>¿Para quién es el programa de coaching 1:1?<i></i></button><div class="ans"><div><p>Está pensado principalmente para docentes que quieren recuperar bienestar, claridad, energía y equilibrio sin dejar de lado su vida profesional. Puede ser especialmente útil si estás viviendo sobrecarga, dificultad para poner límites, problemas de organización, desgaste o pérdida de motivación.</p></div></div></div>
-  <div class="qa"><button>¿Qué problemas puedo trabajar durante el proceso?<i></i></button><div class="ans"><div><p>El acompañamiento se adapta a tu situación. Puedes trabajar temas relacionados con bienestar emocional, organización, hábitos, comunicación, límites, estrés, equilibrio entre vida personal y profesional o dificultades relacionadas con tu experiencia como docente.</p></div></div></div>
+  <div class="qa"><button>¿Para quién es el programa de coaching 1:1?<i></i></button><div class="ans"><div><p>Para cualquier persona que quiera crecer, conocerse mejor y construir una vida más consciente y satisfactoria. Según el momento que vives, puedes elegir entre cuatro programas: Lidera tu vida (crecimiento personal), Mujer 40+ (mujeres de 40 años y más), Diferentemente yo (mujeres con TDAH) y Docente en equilibrio (docentes). Puede ser especialmente útil si estás viviendo sobrecarga, dificultad para poner límites, problemas de organización, desgaste o pérdida de motivación.</p></div></div></div>
+  <div class="qa"><button>¿Qué problemas puedo trabajar durante el proceso?<i></i></button><div class="ans"><div><p>El acompañamiento se adapta a tu situación. Puedes trabajar temas relacionados con bienestar emocional, organización, hábitos, comunicación, límites, estrés, equilibrio entre vida personal y profesional, autoestima, objetivos personales o tus relaciones.</p></div></div></div>
   <div class="qa"><button>¿Cuántas sesiones incluye el programa?<i></i></button><div class="ans"><div><p>El programa de acompañamiento está estructurado en 10 sesiones. La duración y dinámica de cada encuentro se explican durante la valoración para que conozcas claramente cómo funciona el proceso antes de comenzar.</p></div></div></div>
   <div class="qa"><button>¿El coaching es lo mismo que una terapia psicológica?<i></i></button><div class="ans"><div><p>No. El coaching y la terapia tienen objetivos y alcances diferentes. Este programa está orientado al acompañamiento, la definición de objetivos, la aplicación de herramientas y la búsqueda de cambios concretos en tu vida cotidiana. Si una situación requiere atención psicológica o clínica, el coaching no pretende sustituirla.</p></div></div></div>
   <div class="qa"><button>¿Qué pasa si no tengo tiempo para hacer coaching?<i></i></button><div class="ans"><div><p>Precisamente una de las finalidades del acompañamiento es ayudarte a recuperar claridad sobre cómo estás utilizando tu tiempo, energía y atención. No se trata simplemente de agregar más actividades a tu agenda, sino de identificar qué necesitas cambiar y encontrar estrategias que puedas integrar de manera realista en tu vida.</p></div></div></div>
@@ -349,9 +487,9 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding
 
 <footer id="contacto"><div class="wrap">
  <div class="grid">
-  <div class="col"><a class="logo" href="#inicio"><img src="img/Oki-de-Fuentes-Logo-Footer-01.svg" alt="Oki de Fuentes"></a><p style="margin-top:18px">Soy Coach de Bienestar para Docentes. Cuento con 15 años de experiencia en docencia. Mi acompañamiento 1:1 combina empatía, personalización y herramientas prácticas para ayudar a recuperar el bienestar, la claridad y el equilibrio.</p></div>
-  <div class="col"><h4>Enlaces</h4><a href="#inicio">Inicio</a><a href="#acerca">Acerca</a><a href="#problema">El problema</a><a href="#como">Cómo funciona</a><a href="#faqs">Preguntas</a></div>
-  <div class="col"><h4>Contacto</h4><a href="tel:+522221529996">+52 1 (222) 152 9996</a><a href="mailto:hola@okidefuentes.com">hola@okidefuentes.com</a><p>C. 14 Pte. 111, Loc. 11, San Juan Aquiahuac, 72810 San Andrés Cholula, Puebla, México.</p></div>
+  <div class="col"><a class="logo" href="#inicio"><img src="img/Oki-de-Fuentes-Logo-Footer-01.svg" alt="Oki de Fuentes"></a><p style="margin-top:18px">Soy coach de crecimiento personal y bienestar emocional. Mi acompañamiento 1:1 combina empatía, personalización y herramientas prácticas para que construyas una vida más consciente, satisfactoria y alineada con lo que realmente necesitas.</p></div>
+  <div class="col"><h4>Enlaces</h4><a href="#inicio">Inicio</a><a href="#programas">Programas</a><a href="#acerca">Acerca</a><a href="#como">Cómo funciona</a><a href="#faqs">Preguntas</a></div>
+  <div class="col"><h4>Contacto</h4><a href="mailto:hello@okidefuentes.com">hello@okidefuentes.com</a><a href="tel:+522221529996">+52 1 (222) 152 9996</a><p>C. 14 Pte. 111, Loc. 11, San Juan Aquiahuac, 72810 San Andrés Cholula, Puebla, México.</p></div>
   <div class="col"><h4>Ubicación</h4><div class="map"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=C.%2014%20Pte.%20111%20San%20Juan%20Aquiahuac%20San%20Andr%C3%A9s%20Cholula&z=15&output=embed"></iframe></div></div>
  </div>
  <div class="bottom"><span>© 2026 Oki de Fuentes.</span><span><a href="#">Política de Privacidad</a> &nbsp;·&nbsp; <a href="#">Términos del Servicio</a></span></div>
@@ -373,7 +511,7 @@ function count(el){const n=+el.dataset.n,t0=performance.now();(function f(t){con
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('v');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 // situaciones
-const MSG=['Elige las situaciones que vives para ver cómo puedo acompañarte.','Reconocerlo ya es un primer paso. Podemos trabajarlo juntos, a tu ritmo.','Es más común de lo que crees entre docentes, y tiene solución con un plan claro.','Estás cargando mucho. Una valoración te ayudará a ordenar prioridades y recuperar energía.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Mereces un espacio para ti. Da el primer paso hoy: no tienes que seguir cargando todo tú solo/a.'];
+const MSG=['Elige las situaciones que vives para ver cómo puedo acompañarte.','Reconocerlo ya es un primer paso. Podemos trabajarlo juntos, a tu ritmo.','Es más común de lo que crees, y tiene solución con un plan claro.','Estás cargando mucho. Una valoración te ayudará a ordenar prioridades y recuperar energía.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Tu bienestar necesita atención. Agenda tu valoración y empecemos a construir un camino más sostenible.','Mereces un espacio para ti. Da el primer paso hoy: no tienes que seguir cargando todo tú solo/a.'];
 const sits=[...document.querySelectorAll('.sit')],vt=document.getElementById('vtxt'),mt=document.getElementById('meter'),vb=document.getElementById('vbtn');
 function upd(){const on=sits.filter(s=>s.classList.contains('on'));mt.style.width=(on.length/6*100)+'%';vt.style.opacity=0;setTimeout(()=>{vt.textContent=MSG[on.length];vt.style.transition='opacity .4s';vt.style.opacity=1},150);
  vb.href=wa('Hola Oki, me gustaría una valoración.'+(on.length?' Me identifico con: '+on.map(s=>s.querySelector('b').textContent.toLowerCase()).join(', ')+'.':''));vb.target='_blank'}
@@ -381,6 +519,15 @@ sits.forEach(s=>s.onclick=()=>{s.classList.toggle('on');upd()});upd();
 // faq
 document.querySelectorAll('.qa button').forEach(b=>b.onclick=()=>{const q=b.parentElement,o=q.classList.contains('op');document.querySelectorAll('.qa').forEach(x=>x.classList.remove('op'));if(!o)q.classList.add('op')});
 document.querySelector('.qa').classList.add('op');
+// programas: paneles + "Hoy quiero…"
+const pgs=[...document.querySelectorAll('.pg')],fb=[...document.querySelectorAll('#find button')],desk=matchMedia('(min-width:900px)');
+function openPg(k,from){pgs.forEach((p,i)=>{const on=i===k;p.classList.toggle('on',on);p.querySelector('.pg-h').setAttribute('aria-expanded',on)});fb.forEach(b=>b.classList.toggle('on',+b.dataset.k===k));
+ if(from==='find'){const p=pgs[k];p.classList.remove('pulse');void p.offsetWidth;p.classList.add('pulse');if(!desk.matches)setTimeout(()=>p.scrollIntoView({behavior:'smooth',block:'center'}),250)}}
+pgs.forEach((p,i)=>{p.querySelector('.pg-h').onclick=()=>{if(!desk.matches&&p.classList.contains('on')){p.classList.remove('on');fb.forEach(b=>b.classList.remove('on'));return}openPg(i)}});
+fb.forEach(b=>b.onclick=()=>openPg(+b.dataset.k,'find'));
+// acerca: puntos que se abren
+const PEB_URL='';if(PEB_URL)document.getElementById('peb').innerHTML=' <a href="'+PEB_URL+'" target="_blank" rel="noopener" style="font-weight:700;color:var(--br);border-bottom:1.5px solid var(--rose)">Conoce el PEB</a>';
+document.querySelectorAll('.feat').forEach(f=>{const t=()=>{const o=f.classList.toggle('op');f.setAttribute('aria-expanded',o)};f.onclick=e=>{if(e.target.closest('a'))return;t()};f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
 // glow on program items
 document.querySelectorAll('.it').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 </script>
