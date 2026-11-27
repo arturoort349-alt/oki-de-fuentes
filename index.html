@@ -526,7 +526,7 @@ function openPg(k,from){pgs.forEach((p,i)=>{const on=i===k;p.classList.toggle('o
 pgs.forEach((p,i)=>{p.querySelector('.pg-h').onclick=()=>{if(!desk.matches&&p.classList.contains('on')){p.classList.remove('on');fb.forEach(b=>b.classList.remove('on'));return}openPg(i)}});
 fb.forEach(b=>b.onclick=()=>openPg(+b.dataset.k,'find'));
 // acerca: puntos que se abren
-const PEB_URL='';if(PEB_URL)document.getElementById('peb').innerHTML=' <a href="'+PEB_URL+'" target="_blank" rel="noopener" style="font-weight:700;color:var(--br);border-bottom:1.5px solid var(--rose)">Conoce el PEB</a>';
+const PEB_URL='https://programaestrategicodebienestar.com/';if(PEB_URL)document.getElementById('peb').innerHTML=' <a href="'+PEB_URL+'" target="_blank" rel="noopener" style="font-weight:700;color:var(--br);border-bottom:1.5px solid var(--rose)">Conoce el PEB</a>';
 document.querySelectorAll('.feat').forEach(f=>{const t=()=>{const o=f.classList.toggle('op');f.setAttribute('aria-expanded',o)};f.onclick=e=>{if(e.target.closest('a'))return;t()};f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}}});
 // glow on program items
 document.querySelectorAll('.it').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
